@@ -42,7 +42,11 @@
       <a href="#room">객실 3종</a><a href="#stay">숙박업 전용관</a><a href="#coupon">10시 쿠폰</a><a href="#bulk">대량구매</a><a href="#all">전체 상품</a><a href="#join">가입 방법</a>
     </nav>
     
-    <button type="button" class="hd-start" data-join aria-haspopup="dialog"><span class="hd-start-pc">N+ 사업자몰 가입하기</span><span class="hd-start-mo">사업자몰 가입</span></button>
+    <div class="hd-acts">
+      
+      <a class="hd-chat" href="https://open.kakao.com/o/g4zsYpZi" target="_blank" rel="noopener"><i class="ic-chat" aria-hidden="true"></i>이벤트 소식 받기<span class="sr">(카카오톡 오픈채팅, 새 창)</span></a>
+      <button type="button" class="hd-start" data-join aria-haspopup="dialog"><span class="hd-start-pc">N+ 사업자몰 가입하기</span><span class="hd-start-mo">사업자몰 가입</span></button>
+    </div>
   </div>
 </header>
 
@@ -79,9 +83,9 @@
     <img src="assets/img/banner/bn-coupon.webp" width="458" height="468" alt="">
   </span>
 </a>
-<a class="bn-slide bn-why" href="#room">
+<a class="bn-slide bn-why" href="#global">
   <span class="bn-txt">
-    <strong class="bn-tt">60개국 수출 브랜드<br>쿤달 대용량 욕실 3종</strong>
+    <strong class="bn-tt">82개국 수출 브랜드<br>쿤달 대용량 욕실 3종</strong>
     <span class="bn-sb">퍼스트브랜드 대상 두피케어 6년 연속</span>
   </span>
   <span class="bn-art" role="img" aria-label="쿤달 허니 앤 마카다미아 1058ml 샴푸·트리트먼트·바디워시 세 병">
@@ -133,16 +137,38 @@
 <section class="sec" id="room" aria-labelledby="roomTitle">
   <div class="in">
     <div class="sh sh-room">
-      <div><h2 id="roomTitle">객실 욕실 기본 3종</h2><p>객실마다 두는 대용량 1058ml, 묶음으로 사면 더 싸요</p></div>
-      <div class="seg" id="roomSeg" role="group" aria-label="묶음 고르기"></div>
+      <div><h2 id="roomTitle">객실 욕실 기본 3종</h2><p id="roomSub">객실마다 두는 대용량 1058ml, 묶음으로 사면 더 싸요</p></div>
+      <div class="room-ctl"><div class="sz" id="roomSize" role="group" aria-label="용량 고르기"></div><div class="seg" id="roomSeg" role="group" aria-label="묶음 고르기"></div></div>
     </div>
     <div class="room" id="roomList"></div>
   </div>
 </section>
 
+<section class="sec" id="global" aria-labelledby="globalTitle">
+  <div class="in">
+    <div class="sh sh-gl">
+      <div><h2 id="globalTitle">82개국에서 팔리는 쿤달</h2><p>해외 손님에게도 익숙한 브랜드예요</p></div>
+      <div class="gl-nav" role="group" aria-label="해외 매장 사진 넘기기">
+        <button type="button" class="gl-b" data-gl="prev" aria-label="이전 사진" aria-controls="globalList"><i class="ic-prev" aria-hidden="true"></i></button>
+        <button type="button" class="gl-b" data-gl="next" aria-label="다음 사진" aria-controls="globalList"><i class="ic-next" aria-hidden="true"></i></button>
+      </div>
+    </div>
+    <ul class="gl" id="globalList" tabindex="0" aria-label="해외 매장 사진">
+      
+      <li class="gl-it"><figure><div class="gl-ph"><img src="assets/img/global/g1-v.webp" srcset="assets/img/global/g1-v.webp 440w, assets/img/global/g1-v@2x.webp 597w" sizes="(min-width: 1365px) 308px, (min-width: 1152px) 228px, min(70vw, 300px)" alt="미국 코스트코 매장에 쌓인 쿤달 허니 앤 마카다미아 샴푸·트리트먼트 세트 상자" width="440" height="550" loading="lazy" decoding="async"></div><figcaption>미국 코스트코</figcaption></figure></li>
+      <li class="gl-it"><figure><div class="gl-ph"><img src="assets/img/global/g2-v.webp" srcset="assets/img/global/g2-v.webp 440w, assets/img/global/g2-v@2x.webp 874w" sizes="(min-width: 1365px) 308px, (min-width: 1152px) 228px, min(70vw, 300px)" alt="미국 타겟 매장 선반의 쿤달 허니 앤 마카다미아 샴푸·컨디셔너 진열" width="440" height="550" loading="lazy" decoding="async"></div><figcaption>미국 타겟</figcaption></figure></li>
+      <li class="gl-it"><figure><div class="gl-ph"><img src="assets/img/global/g3-v.webp" srcset="assets/img/global/g3-v.webp 440w, assets/img/global/g3-v@2x.webp 655w" sizes="(min-width: 1365px) 308px, (min-width: 1152px) 228px, min(70vw, 300px)" alt="미국 크로거 매장 선반에 놓인 쿤달 바디워시 여러 종" width="440" height="550" loading="lazy" decoding="async"></div><figcaption>미국 크로거</figcaption></figure></li>
+      <li class="gl-it"><figure><div class="gl-ph"><img src="assets/img/global/g5-v.webp" srcset="assets/img/global/g5-v.webp 440w, assets/img/global/g5-v@2x.webp 655w" sizes="(min-width: 1365px) 308px, (min-width: 1152px) 228px, min(70vw, 300px)" alt="미국 올리브영 매장 선반의 쿤달 허니 앤 마카다미아 샴푸·트리트먼트" width="440" height="550" loading="lazy" decoding="async"></div><figcaption>미국 올리브영</figcaption></figure></li>
+      <li class="gl-it"><figure><div class="gl-ph"><img src="assets/img/global/g7-v.webp" srcset="assets/img/global/g7-v.webp 440w, assets/img/global/g7-v@2x.webp 880w" sizes="(min-width: 1365px) 308px, (min-width: 1152px) 228px, min(70vw, 300px)" alt="일본 아인즈토르페 매장 선반의 쿤달 허니 앤 마카다미아 샴푸·트리트먼트와 안내 포스터" width="440" height="550" loading="lazy" decoding="async"></div><figcaption>일본 아인즈토르페</figcaption></figure></li>
+      <li class="gl-it"><figure><div class="gl-ph"><img src="assets/img/global/g8-v.webp" srcset="assets/img/global/g8-v.webp 440w, assets/img/global/g8-v@2x.webp 880w" sizes="(min-width: 1365px) 308px, (min-width: 1152px) 228px, min(70vw, 300px)" alt="일본 로프트 매장 진열대의 쿤달 프로틴 본딩 샴푸·트리트먼트·헤어 미스트" width="440" height="550" loading="lazy" decoding="async"></div><figcaption>일본 로프트</figcaption></figure></li>
+      
+    </ul>
+  </div>
+</section>
+
 <section class="sec" id="stay" aria-labelledby="stayTitle">
   <div class="in">
-    <div class="sh"><div><h2 id="stayTitle">숙박업 전용관</h2><p>업종에 맞춰 골라 봤어요</p></div></div>
+    <div class="sh"><div><h2 id="stayTitle">숙박업 전용관</h2><p>쓰임새별로 골라 봤어요</p></div></div>
     <div class="stay" id="stayList"></div>
     <div class="pg pg-stay" role="group" aria-label="숙박업 전용관 페이지" hidden>
       <button type="button" class="pg-b" data-pg="prev" aria-label="이전 페이지"><i class="ic-prev" aria-hidden="true"></i></button>
@@ -357,7 +383,7 @@
     
     <p class="ft-fn" id="ftFn">*적립 반영가: 사업자가에서 10시 쿠폰과 <span data-kd="rewardRate"></span>&nbsp;적립을 뺀 금액이에요. 쿠폰은 선착순이고, 실제 결제 금액은 N+ 사업자몰 결제 화면을 따라요. <span data-kd="asOf"></span>&nbsp;기준.</p>
     <div class="ft-info" id="ftInfo"></div>
-    <p class="ft-src">출처: 쿤달 회사 소개 자료(2026년 2분기), 한국경제(2025.1.13), N+ 사업자몰 상품 화면 리뷰(<span data-kd="reviewAsOf"></span>)</p>
+    <p class="ft-src">출처: 쿤달 회사 자료(2026.12), 한국경제(2025.1.13), 쿤달 브랜드스토어 상품 리뷰(<span data-kd="reviewAsOf"></span>)</p>
     <p class="ft-copy">© 2026 주식회사 더스킨팩토리</p>
   </div>
 </footer>
